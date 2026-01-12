@@ -1,6 +1,4 @@
-Slogan Classifier & Generator (Neural Network Capstone)# Slogan Classifier & Generator (Neural Network Capstone)
 
-**End-to-end deep learning project building and evaluating LSTM-based models to generate industry-themed slogans and classify their corresponding industries.**
 
 ---
 
